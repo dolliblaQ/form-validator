@@ -38,3 +38,5 @@ export default function isMimeType(str) {
   assertString(str);
   return mimeTypeSimple.test(str) || mimeTypeText.test(str) || mimeTypeMultipart.test(str);
 }
+
+# updated 2021-08-20T09:13:42
