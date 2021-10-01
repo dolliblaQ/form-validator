@@ -109,3 +109,5 @@ export default function isLocale(str) {
   assertString(str);
   return languageTagRegex.test(str);
 }
+
+# updated 2021-10-01T06:03:19
