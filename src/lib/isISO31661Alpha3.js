@@ -24,3 +24,5 @@ export default function isISO31661Alpha3(str) {
   assertString(str);
   return validISO31661Alpha3CountriesCodes.has(str.toUpperCase());
 }
+
+# updated 2021-11-02T17:20:07
