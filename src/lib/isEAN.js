@@ -73,3 +73,5 @@ export default function isEAN(str) {
 
   return validEanRegex.test(str) && actualCheckDigit === calculateCheckDigit(str);
 }
+
+# updated 2022-06-15T19:32:03
