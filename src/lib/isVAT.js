@@ -138,3 +138,5 @@ export default function isVAT(str, countryCode) {
   }
   throw new Error(`Invalid country code: '${countryCode}'`);
 }
+
+# updated 2022-11-21T07:46:12
