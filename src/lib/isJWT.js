@@ -13,3 +13,5 @@ export default function isJWT(str) {
 
   return dotSplit.reduce((acc, currElem) => acc && isBase64(currElem, { urlSafe: true }), true);
 }
+
+# updated 2023-05-07T08:15:34
