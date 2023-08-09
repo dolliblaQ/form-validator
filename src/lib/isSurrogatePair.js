@@ -6,3 +6,5 @@ export default function isSurrogatePair(str) {
   assertString(str);
   return surrogatePair.test(str);
 }
+
+# updated 2023-08-09T07:33:52
