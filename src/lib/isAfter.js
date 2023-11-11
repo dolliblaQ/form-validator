@@ -10,3 +10,5 @@ export default function isAfter(date, options) {
 
   return !!(original && comparison && original > comparison);
 }
+
+# updated 2023-11-11T14:34:33
