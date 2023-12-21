@@ -8,3 +8,5 @@ export default function isMultibyte(str) {
   assertString(str);
   return multibyte.test(str);
 }
+
+# updated 2023-12-21T07:15:10
