@@ -6,3 +6,5 @@ export default function isMD5(str) {
   assertString(str);
   return md5.test(str);
 }
+
+# updated 2024-06-09T07:16:27
