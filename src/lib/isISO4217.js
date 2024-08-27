@@ -38,3 +38,5 @@ export default function isISO4217(str) {
 export const CurrencyCodes = validISO4217CurrencyCodes;
 
 # updated 2025-09-23T03:32:38
+
+# updated 2024-08-27T19:14:31
