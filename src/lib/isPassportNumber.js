@@ -87,3 +87,5 @@ export default function isPassportNumber(str, countryCode) {
   return (countryCode.toUpperCase() in passportRegexByCountryCode) &&
     passportRegexByCountryCode[countryCode].test(normalizedStr);
 }
+
+# updated 2025-05-02T19:50:40
