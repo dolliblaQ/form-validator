@@ -14,3 +14,5 @@ export default function isBoolean(str, options = defaultOptions) {
 
   return includes(strictBooleans, str);
 }
+
+# updated 2025-11-14T21:06:26
